@@ -124,6 +124,7 @@
             {
                 "name": "Minimal Example",
                 "ChameleonTools": "../Python/Example/MinimalExample.json",
+                "tooltip": "最小示例工具，用于演示 TAPython Chameleon 工具的基础交互方式。",
                 "icon": {
                     "style": "ChameleonStyle",
                     "name": "Flash"
@@ -132,6 +133,7 @@
             {
                 "name": "Chameleon Widget Gallery",
                 "ChameleonTools": "../Python/ChameleonGallery/ChameleonGallery.json",
+                "tooltip": "查看和测试 Chameleon 支持的控件与界面样式示例。",
                 "icon": {
                     "style": "ChameleonStyle",
                     "name": "Picture"
@@ -140,12 +142,14 @@
             {
                 "name": "Chameleon Shelf Tool",
                 "ChameleonTools": "../Python/ShelfTools/Shelf.json",
+                "tooltip": "打开快捷工具架，集中访问常用编辑器操作。",
                 "icon": {
                     "ImagePathInPlugin": "Resources/briefcase_32x.png"
                 }
             },
             {
                 "name": "Development",
+                "tooltip": "开发与调试相关工具集合。",
                 "icon": {
                     "ImagePathInPlugin": "Resources/Chameleon_32x.png"
                 },
@@ -153,6 +157,7 @@
                     {
                         "name": "Object Detail Viewer",
                         "ChameleonTools": "../Python/QueryTools/ObjectDetailViewer.json",
+                        "tooltip": "查看对象详细属性并辅助排查编辑器内对象状态。",
                         "enabled": true,
                         "icon": {
                             "style": "ChameleonStyle",
@@ -162,6 +167,7 @@
                     {
                         "name": "Static Mesh Batch Tool",
                         "ChameleonTools": "../Python/StaticMeshBatchTool/StaticMeshBatchTool.json",
+                        "tooltip": "批量设置静态网格的全UV精度，并可按需同步高精度切线基与重算法线/切线。",
                         "enabled": true,
                         "icon": {
                             "style": "ChameleonStyle",
@@ -173,10 +179,13 @@
             {
                 "name": "Batch Rename Tool",
                 "ExtensionHookName": "OnToolBarChameleon",
+                "tooltip": "批量为选中资产添加前缀并执行重命名。",
                 "ChameleonTools": "../Python/BatchRenameTool/BatchRenameTool.json"
             },
             {
+                "name": "Lighting Tools",
                 "ExtensionHookName": "OnToolBarChameleon",
+                "tooltip": "灯光相关的管理与批处理工具。",
                 "items": [
                     {
                         "name": "Point Light Manager",
@@ -188,11 +197,13 @@
             {
                 "name": "Simple Input Tool",
                 "ExtensionHookName": "OnToolBarChameleon",
+                "tooltip": "输入简单文本参数并触发对应的工具逻辑。",
                 "ChameleonTools": "../Python/SimpleInputTool/SimpleInputTool.json"
             },
             {
                 "name": "场景选择工具",
                 "ExtensionHookName": "OnToolBarChameleon",
+                "tooltip": "按物件类型和关卡范围批量筛选并选中场景中的 Actor。",
                 "ChameleonTools": "../Python/SceneSelectTool/SceneSelectTool.json"
             }
         ]
