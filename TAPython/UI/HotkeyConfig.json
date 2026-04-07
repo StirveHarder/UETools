@@ -15,6 +15,9 @@
         },
         "HotkeyE": {
             "command": "print('Hotkey E')"
+        },
+        "HotkeyF": {
+            "StaticMeshBatchTool": "../Python/StaticMeshBatchTool/StaticMeshBatchTool.json"
         }
     }
 }

@@ -1,0 +1,136 @@
+{
+    "TabLabel": "Static Mesh Batch Tool",
+    "InitTabSize": [700, 600],
+    "InitTabPosition": [500, 200],
+    "InitPyCmd": "import StaticMeshBatchTool.StaticMeshBatchTool as BatchTool, importlib; importlib.reload(BatchTool); batch_tool = BatchTool.StaticMeshBatchController(%JsonPath)",
+    "Root": {
+        "SVerticalBox": {
+            "Slots": [
+                {
+                    "AutoHeight": true,
+                    "Padding": [15, 15, 15, 10],
+                    "STextBlock": {
+                        "Text": "Static Mesh Batch Tool (UE5.1-5.5)",
+                        "Font": ["Segoe UI", "14", "Bold"],
+                        "ColorAndOpacity": [1.0, 1.0, 1.0, 1.0]
+                    }
+                },
+                {
+                    "AutoHeight": true,
+                    "Padding": [15, 0, 15, 5],
+                    "STextBlock": {
+                        "Text": "功能说明：自动为选中的静态网格设置全UV精度，并同步高精度切线基与重算法线/切线（多版本兼容）",
+                        "Font": ["Segoe UI", "10"],
+                        "ColorAndOpacity": [0.8, 0.8, 0.8, 1.0]
+                    }
+                },
+                {
+                    "AutoHeight": true,
+                    "Padding": [15, 4, 15, 10],
+                    "SVerticalBox": {
+                        "Slots": [
+                            {
+                                "AutoHeight": true,
+                                "Padding": [0, 0, 0, 6],
+                                "SCheckBox": {
+                                    "Aka": "CheckFullPrecisionUV",
+                                    "IsChecked": true,
+                                    "Content": {
+                                        "STextBlock": {
+                                            "Text": "  设置全UV精度"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "AutoHeight": true,
+                                "SCheckBox": {
+                                    "Aka": "CheckSyncBuildFlags",
+                                    "IsChecked": true,
+                                    "Content": {
+                                        "STextBlock": {
+                                            "Text": "  同步高精度切线基与重算法线/切线"
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "AutoHeight": true,
+                    "Padding": [15, 0, 15, 15],
+                    "SHorizontalBox": {
+                        "Slots": [
+                            {
+                                "FillWidth": 1.0,
+                                "Padding": [0, 0, 10, 0],
+                                "SButton": {
+                                    "Text": "执行批量更新",
+                                    "OnClick": "batch_tool.execute_batch_update()",
+                                    "ButtonStyle": {
+                                        "Style": "FEditorStyle",
+                                        "Name": "FlatButton.Success"
+                                    },
+                                    "TextStyle": {
+                                        "Style": "FEditorStyle",
+                                        "Name": "SmallBoldFont"
+                                    }
+                                }
+                            },
+                            {
+                                "AutoWidth": true,
+                                "SButton": {
+                                    "Text": "清除日志",
+                                    "OnClick": "batch_tool.clear_log()",
+                                    "ButtonStyle": {
+                                        "Style": "FEditorStyle",
+                                        "Name": "FlatButton"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "AutoHeight": true,
+                    "Padding": [15, 0, 15, 10],
+                    "SEditableTextBox": {
+                        "Aka": "StatusText",
+                        "IsReadOnly": true,
+                        "Text": "准备就绪。请选择处理选项，并在内容浏览器中选择静态网格后点击执行。",
+                        "BackgroundColor": [0.1, 0.1, 0.1, 1.0],
+                        "ForegroundColor": [1.0, 1.0, 1.0, 1.0]
+                    }
+                },
+                {
+                    "FillHeight": 1.0,
+                    "Padding": [15, 0, 15, 15],
+                    "SBorder": {
+                        "BorderImage": {
+                            "Style": "FCoreStyle",
+                            "Brush": "ToolPanel.GroupBorder"
+                        },
+                        "Content": {
+                            "SScrollBox": {
+                                "Orientation": "Vertical",
+                                "Slots": [
+                                    {
+                                        "SEditableTextBox": {
+                                            "Aka": "OutputLog",
+                                            "IsReadOnly": true,
+                                            "Text": "日志输出区域...",
+                                            "WrapTextAt": 680,
+                                            "BackgroundColor": [0.05, 0.05, 0.05, 1.0],
+                                            "ForegroundColor": [0.0, 1.0, 0.0, 1.0]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
